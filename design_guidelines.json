@@ -1,0 +1,116 @@
+{
+  "theme_and_concept": {
+    "primary_vibe": "Premium, luxurious, high-trust, top-tier EPC (Engineering, Procurement, Construction) contractor.",
+    "archetype": "ARCHETYPE 5: LUXURY (Premium, Depth) blended with ARCHETYPE 4: SWISS (Authority, Clarity).",
+    "theme_mode": "Dark theme (conveys depth, high-end engineering, and makes gold/amber accents pop).",
+    "core_philosophy": "Design for scale and authority. The user should feel they are dealing with a company that builds airports and stadiums, not a local electrician."
+  },
+  "typography": {
+    "headings": {
+      "font_family": "Clash Display or Cabinet Grotesk",
+      "style": "Bolder, slightly condensed sans-serif. Highly authoritative.",
+      "weight": "font-semibold to font-black",
+      "tracking": "tracking-tight"
+    },
+    "body": {
+      "font_family": "Manrope",
+      "style": "Clean, modern, highly legible sans-serif for technical data and descriptions.",
+      "weight": "font-normal to font-medium",
+      "leading": "leading-relaxed"
+    },
+    "labels_and_overlines": {
+      "font_family": "Manrope",
+      "style": "Uppercase, wide tracking.",
+      "tracking": "tracking-[0.2em]",
+      "size": "text-xs to text-sm"
+    }
+  },
+  "color_palette": {
+    "background": {
+      "base": "#0B132B",
+      "surface": "#121418",
+      "surface_elevated": "#1C2029"
+    },
+    "text": {
+      "primary": "#F8FAFC",
+      "secondary": "#94A3B8",
+      "inverse": "#0B132B"
+    },
+    "accents": {
+      "primary": "#D4AF37",
+      "primary_hover": "#FBE18D",
+      "amber": "#F59E0B",
+      "glow": "rgba(212, 175, 55, 0.5)"
+    },
+    "borders": {
+      "default": "rgba(255, 255, 255, 0.1)",
+      "focus": "#D4AF37"
+    }
+  },
+  "layout_and_spacing": {
+    "spacing_scale": "Generous. Use py-24 or py-32 for section spacing. gap-8 to gap-16 for grids.",
+    "grids": "Bento Grid Protocol. Avoid perfect symmetry for features/services. Mix col-span-1, col-span-2, and row-span-2 for dynamic layouts.",
+    "containers": "Max-width containers (max-w-7xl) with generous side padding (px-6 md:px-12)."
+  },
+  "surfaces_and_materials": {
+    "header": "Crystal Glassmorphism: backdrop-blur-xl bg-[#0B132B]/80 border-b border-white/10. Do NOT use fully transparent.",
+    "cards": "Neumorphic / Dark Glass: bg-white/5 border border-white/10 rounded-xl. Hover state should include a subtle metallic gold border tint and slight -translate-y-1.",
+    "hero_overlay": "Gradient Fade: bg-gradient-to-r from-[#0B132B]/95 via-[#0B132B]/70 to-transparent. Ensures text contrast while showing the industrial background."
+  },
+  "components_and_features": {
+    "navigation": "Sticky Header with Logo, Links (Home, Services, Portfolio, Store, Contact), and a prominent 'Get Quotation' button (Gold solid).",
+    "hero": "Massive text (text-5xl to text-6xl+). Background image of a stadium/infrastructure. Two CTAs: 'Get Quotation' (Primary) and 'Explore Projects' (Secondary outline).",
+    "trust_bar": "Infinite marquee (using framer-motion) showing major projects: 'Narendra Modi Stadium • Mumbai-Ahmedabad Metro • Godrej • AMD • Dholera • Jaipur Airport'.",
+    "services_grid": "Bento-style layout for the 10 MEPF services. Use icons (lucide-react) and hover animations.",
+    "portfolio": "Masonry or CSS Grid with service filters. High-quality imagery of infrastructure.",
+    "e_commerce_store": "Product cards for Wires, MCBs, CCTV. Clear 'Add to Quote/Cart' actions.",
+    "forms": "Use Shadcn UI Input, Textarea, Select. Custom styled to dark mode with gold focus rings.",
+    "floating_ctas": "Fixed WhatsApp button (bottom right) and 'Get Quotation' floating pill."
+  },
+  "motion_and_interactions": {
+    "scrolling": "Lenis smooth scrolling is MANDATORY for the premium feel.",
+    "reveals": "Framer Motion staggered fade-up for grid items and typography.",
+    "hover": "Buttons should have a slight scale (scale-105) or background glow. Cards should lift."
+  },
+  "media_and_images": {
+    "hero_stadium": "https://images.unsplash.com/photo-1676746424139-77f8bd8922a8",
+    "stadium_alternative": "https://images.unsplash.com/photo-1573838886533-c90767b6e60e",
+    "control_panel": "https://images.unsplash.com/photo-1544724569-5f546fd6f2b5",
+    "engineer_site": "https://images.unsplash.com/photo-1768677903496-becc4be07258",
+    "airport_terminal": "https://images.unsplash.com/photo-1687552626877-f4596995931c",
+    "metro_infrastructure": "https://images.unsplash.com/photo-1556695736-d287caebc48e",
+    "cctv_product": "https://images.pexels.com/photos/96612/pexels-photo-96612.jpeg",
+    "cctv_product_alt": "https://images.pexels.com/photos/430208/pexels-photo-430208.jpeg",
+    "electrical_wires": "https://images.unsplash.com/photo-1635335874521-7987db781153"
+  },
+  "testing": {
+    "attributes": "Add data-testid to all buttons, links, and form inputs (e.g., data-testid='hero-quote-button')."
+  },
+  "instructions_to_main_agent": [
+    "Initialize standard React app with Tailwind and Shadcn.",
+    "Install dependencies: framer-motion, lucide-react, @studio-freight/react-lenis, sonner.",
+    "Configure Tailwind with the provided color palette (Navy/Charcoal/Gold) and fonts (Clash Display, Manrope).",
+    "Do NOT apply global transitions like 'transition: all' in CSS. Use specific utility classes.",
+    "Build the Sticky Header (Crystal Glass) and Hero Section with gradient overlay and provided stadium image.",
+    "Implement Trust Bar (Marquee) showcasing the major projects listed.",
+    "Build Services Grid (Bento style) and Featured Projects (Portfolio).",
+    "Build E-commerce section for products with 'Add to Quote' functionality.",
+    "Ensure the Quote Form and Contact Form are functional using Shadcn components and include Google Map placeholder.",
+    "Add fixed floating action buttons for WhatsApp and Quotation."
+  ],
+  "universal_guidelines_for_main_agent": [
+    "You tend to converge toward generic outputs. Avoid this: make creative, distinctive frontends that surprise and delight.",
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients.",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects with backdrop filters (12-24px blur).",
+    "You MUST NOT apply universal transition. Eg: transition: all.",
+    "You MUST NOT center align the app container, ie do not add .App { text-align: center; }.",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations.",
+    "NEVER: use AI assistant Emoji characters for icons. Use lucide-react.",
+    "Every interaction needs micro-animations - hover states, transitions.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Prioritize using pre-existing components from src/components/ui when applicable.",
+    "Use sonner for toasts."
+  ]
+}

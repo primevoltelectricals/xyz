@@ -1,0 +1,4 @@
+/* App-level CSS reserved for App.js layout only. Global styles live in index.css */
+.App {
+  min-height: 100vh;
+}
